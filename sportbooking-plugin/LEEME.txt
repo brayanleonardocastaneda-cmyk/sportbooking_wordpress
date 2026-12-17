@@ -1,0 +1,34 @@
+SPORTBOOKING - PLUGIN WORDPRESS
+Version 1.0.0
+
+INSTALACION
+1. En WordPress entra a Plugins > Añadir nuevo > Subir plugin.
+2. Selecciona sportbooking-wordpress.zip e instala.
+3. Pulsa Activar.
+4. Ve a Páginas > Añadir nueva. Título: SportBooking.
+5. En el contenido agrega exactamente: [sportbooking]
+6. Publica la página y entra a ella para ver el catálogo.
+7. En el escritorio aparecerá el menú SportBooking > Canchas. Crea las canchas y pega URLs de fotos (una URL por línea).
+8. En SportBooking > Reservas consulta reservas y exporta CSV.
+9. En SportBooking > Reportes consulta las métricas iniciales.
+10. En SportBooking > Validador QR valida códigos generados.
+
+ROLES
+- Administrador: WordPress Administrador.
+- Auxiliar: crea un usuario en Usuarios > Añadir nuevo y asigna el rol "Auxiliar de reservas".
+- Cliente: se registra desde el enlace Registrarse de la página SportBooking.
+
+IMPORTANTE - ALCANCE DE ESTA VERSION
+Esta es una primera versión funcional de base: catálogo, filtros, detalle, horarios ocupados, reservas autenticadas, pago simulado, comprobante con QR, cancelación, reseñas, perfiles, gestión básica de canchas, validación de QR, CSV y métricas iniciales.
+No incluye todavía autenticación Google, OTP por correo, MFA, integración real con Google Calendar, carga de archivos desde el formulario (usa URLs de imágenes), gráficas avanzadas, calendario visual ni el flujo completo de reservas presenciales del auxiliar. El QR es de uso único al validarlo desde el panel; la validación depende de que el usuario tenga el permiso correspondiente.
+
+SEGURIDAD Y PRUEBAS
+- Instala primero en una copia local/de pruebas.
+- Haz una copia de seguridad de WordPress y la base de datos antes de instalar.
+- No uses datos personales reales ni cobros reales en esta versión.
+- El pago es una simulación; no se conecta con bancos ni pasarelas.
+- La disponibilidad se vuelve a comprobar al confirmar, pero para alta concurrencia se recomienda añadir bloqueo transaccional y pruebas adicionales.
+- Tras activar, si no aparecen enlaces o páginas, ve a Ajustes > Enlaces permanentes y pulsa Guardar cambios.
+
+DESINSTALACION
+Desactivar el plugin no borra sus tablas. Eliminar el plugin desde WordPress tampoco elimina automáticamente los datos; esto es intencional para evitar pérdida accidental.

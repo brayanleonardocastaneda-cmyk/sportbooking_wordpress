@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',function(){var qr=document.getElementById('sb-qr');if(qr&&window.QRCode){new QRCode(qr,{text:qr.getAttribute('data-code'),width:190,height:190,correctLevel:QRCode.CorrectLevel.H});}});
