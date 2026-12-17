@@ -20,3 +20,5 @@ Plugin de WordPress en entorno local (XAMPP + tema Hestia) para la gestión y re
 <img width="959" height="420" alt="Captura de pantalla 2026-12-16 230133" src="https://github.com/user-attachments/assets/66ecd948-638f-43bf-aa9e-17839eea8f17" />
 <img width="506" height="400" alt="Captura de pantalla 2026-12-16 230044" src="https://github.com/user-attachments/assets/ad28841d-9cd0-4ef1-b440-3ed53cc5e569" />
 <img width="478" height="400" alt="Captura de pantalla 2026-12-16 230028" src="https://github.com/user-attachments/assets/0596f2a0-524f-4ddc-aa5f-4e4d99e22ed2" />
+# Enlace del tablero digital
+https://github.com/users/brayanleonardocastaneda-cmyk/projects/1/views/1
